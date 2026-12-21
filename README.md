@@ -30,7 +30,6 @@ status    : Open to opportunities
 
 <br/>
 
-<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="40" height="40" alt="Hugging Face" />
 
 </div>
 
