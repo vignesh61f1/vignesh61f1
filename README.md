@@ -42,7 +42,6 @@ status    : Open to opportunities
 
 <img src="https://go-skill-icons.vercel.app/api/icons?i=python,crewai,langchain,huggingface,tensorflow,opencv,react,androidstudio,fastapi,mysql,postgresql&theme=dark&perline=6" alt="Technology Stack" />
 
-</div>
 
 <br/>
 
