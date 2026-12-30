@@ -5,20 +5,32 @@
 
 **AI Engineer · Mobile · Full Stack**
 
-`IDEATE. BUILD. SHIP. REPEAT.`
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=firefoxbrowser&logoColor=86EFAC)](https://www.saivignesh.me/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=86EFAC)](https://linkedin.com/in/saivignesh2411)
+<p align="center">
+  <a href="https://www.saivignesh.me/">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefox-browser&logoColor=white" />
+  </a>
+  
+  <a href="mailto:saivignesh567@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+  </a>
+  
+  <a href="https://www.linkedin.com/in/saivignesh2411">
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  </a>
+  
+  <a href="https://leetcode.com/u/sai_vignesh_2411/">
+    <img src="https://img.shields.io/badge/LeetCode-111111?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+  </a>
+</p>
 
 </div>
 
 ### About
 
 ```yaml
-education : B.Tech — Artificial Intelligence & Machine Learning
-graduation: 2026
-building  : Mobile & Web Applications
-exploring : Agentic AI · LLM Applications · Automation
+name      : Sai Vignesh
+focus     : Mobile Apps · Web Apps · Fastapi (Backend) · AI Voice Agents · LLM Applications
+exploring : Agentic AI · LLM Applications · Automations
 status    : Open to opportunities
 ```
 
@@ -26,7 +38,7 @@ status    : Open to opportunities
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,react,html,css,androidstudio,fastapi,mysql,firebase,pytorch,tensorflow,opencv&theme=dark&perline=7" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=python,crewai,react,androidstudio,fastapi,mysql,langchain,huggingface,postgresql,tensorflow,opencv&theme=dark&perline=7" alt="Technology stack" />
 
 <br/>
 
