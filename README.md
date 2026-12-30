@@ -38,12 +38,10 @@ status    : Open to opportunities
 <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/crewai-auto.svg" width="48" alt="CrewAI" />
 <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/langchain-auto.svg" width="48" alt="LangChain" />
 <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/huggingface-auto.svg" width="48" alt="Hugging Face" />
-<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/tensorflow-auto.svg" width="48" alt="TensorFlow" />
 <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/opencv-auto.svg" width="48" alt="OpenCV" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/react-auto.svg" width="48" alt="React" />
 <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/reactnative-auto.svg" width="48" alt="React Native" />
 <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/androidstudio-auto.svg" width="48" alt="Android Studio" />
 <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/fastapi.svg" width="48" alt="FastAPI" />
