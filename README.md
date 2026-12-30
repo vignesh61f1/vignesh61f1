@@ -36,9 +36,13 @@ status    : Open to opportunities
 
 ### Technologies
 
+### Technologies
+
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,crewai,react,androidstudio,fastapi,mysql,langchain,huggingface,postgresql,tensorflow,opencv&theme=dark&perline=7" alt="Technology stack" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=python,crewai,langchain,huggingface,tensorflow,opencv,react,androidstudio,fastapi,mysql,postgresql&theme=dark&perline=6" alt="Technology Stack" />
+
+</div>
 
 <br/>
 
