@@ -34,7 +34,21 @@ status    : Open to opportunities
 
 <div align="center">
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,crewai,langchain,huggingface,opencv,reactnative,androidstudio,fastapi,mysql,postgresql&theme=dark&perline=6" alt="Technology Stack" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/python-auto.svg" width="48" alt="Python" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/crewai-auto.svg" width="48" alt="CrewAI" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/langchain-auto.svg" width="48" alt="LangChain" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/huggingface-auto.svg" width="48" alt="Hugging Face" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/tensorflow-auto.svg" width="48" alt="TensorFlow" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/opencv-auto.svg" width="48" alt="OpenCV" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/react-auto.svg" width="48" alt="React" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/reactnative-auto.svg" width="48" alt="React Native" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/androidstudio-auto.svg" width="48" alt="Android Studio" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/fastapi.svg" width="48" alt="FastAPI" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mysql-auto.svg" width="48" alt="MySQL" />
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/postgresql-auto.svg" width="48" alt="PostgreSQL" />
 
 </div>
 
